@@ -1,0 +1,10 @@
+{
+  "name": "earthsense-ai-v8",
+  "private": true,
+  "version": "8.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/app.test.mjs"
+  }
+}
