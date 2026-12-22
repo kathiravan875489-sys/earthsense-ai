@@ -1,7 +1,7 @@
 {
-  "name": "earthsense-ai-v8",
+  "name": "earthsense-ai-v30",
   "private": true,
-  "version": "8.0.0",
+  "version": "30.0.0",
   "type": "module",
   "scripts": {
     "start": "node server.mjs",

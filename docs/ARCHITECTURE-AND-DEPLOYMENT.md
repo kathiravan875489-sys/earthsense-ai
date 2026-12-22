@@ -1,4 +1,4 @@
-# EarthSense AI v3 — Architecture & Deployment
+# EarthSense AI v27 — Architecture & Deployment
 Created by Team TITANS. Tagline: Sense the Earth. Secure the Future.
 
 ## Delivered (offline hackathon edition)
@@ -8,11 +8,11 @@ REST API under `/api/v1` mirrors the production contract. Data persists in brows
 ## Production target (spec)
 Next.js + TypeScript + Tailwind frontend (Vercel), FastAPI backend (Render/Docker),
 Supabase PostgreSQL + PostGIS + Auth + Storage + Realtime + RLS, trained vision model / VLM adapter,
-OpenAQ/weather/routing/satellite providers. Migration starter: `supabase/migrations/001_earthsense.sql`.
+OpenAQ/weather/routing/satellite providers. Migration: `supabase/migrations/001_earthsense.sql` (included). Setup: docs/SUPABASE-SETUP.md. Deploy: docs/DEPLOYMENT-CHECKLIST.md. AI: /api/ai/status + /api/ai/guide, key in .env.local.
 Env template: `.env.example` (placeholders only — never commit secrets, never expose service-role key to browser).
 
 ## Run locally (Windows / VS Code)
-1. Install Node.js LTS. 2. Extract zip to `C:\earthsense-v3` (outside OneDrive).
+1. Install Node.js LTS. 2. Extract zip to `C:\earthsense-v27` (outside OneDrive).
 3. Double-click `EARTHSENSE-START-HERE.bat` OR open folder in VS Code, terminal `npm start`.
 4. Open http://localhost:3760 . Tests: `npm test`.
 

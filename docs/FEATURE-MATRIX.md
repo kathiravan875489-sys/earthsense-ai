@@ -23,13 +23,13 @@ Created by Team TITANS. Statuses are honest: SIMULATED / CONFIGURATION REQUIRED 
 | 17 | Fake image screening | Working offline | SHA-256 reuse flag | Logic test | Risk indicator only | Production hardening with Supabase |
 | 18 | AI complaint generator | Working offline | Template generator | Browser audit | Editable draft | Production hardening with Supabase |
 | 19 | AI confidence score | Working offline | Rule confidence | Logic test | Low -> human review | Production hardening with Supabase |
-| 20 | Before/after verification | Working on-device | pHash + colour diff | Logic test | Human approval required | Production hardening with Supabase |
-| 21 | AI plant scanner | Trait rules | Sample trait table | Logic test | API config for real ID | Configure provider/model |
-| 22 | Animal identification | Trait rules | Sample trait table | Logic test | API config required | Configure provider/model |
-| 23 | Bird identification | Trait rules | Sample trait table | Logic test | API config required | Configure provider/model |
-| 24 | Insect identification | Trait rules | Sample trait table | Logic test | API config required | Configure provider/model |
-| 25 | Biodiversity map | Working offline | Observation layer | Browser audit | Approximate locations | Production hardening with Supabase |
-| 26 | Endangered awareness | Working (honest) | Verified-observation counts | Browser audit | No invented status | Production hardening with Supabase |
+| 20 | Before/after verification | Authority Desk proof (Scanner card removed v19) | After-photo resolve | Logic test | Human approval required | Production hardening with Supabase |
+| 21 | AI plant scanner | Removed in v19 | Sample trait table | Logic test | API config for real ID | Configure provider/model |
+| 22 | Animal identification | Removed in v19 | Sample trait table | Logic test | API config required | Configure provider/model |
+| 23 | Bird identification | Removed in v19 | Sample trait table | Logic test | API config required | Configure provider/model |
+| 24 | Insect identification | Removed in v19 | Sample trait table | Logic test | API config required | Configure provider/model |
+| 25 | Biodiversity map | Removed in v19 | Observation layer | Browser audit | Approximate locations | Production hardening with Supabase |
+| 26 | Endangered awareness | Removed in v19 | Verified-observation counts | Browser audit | No invented status | Production hardening with Supabase |
 | 27 | Tree plantation tracker | Working offline | Local records | Browser audit | Survival needs follow-up | Production hardening with Supabase |
 | 28 | Live AQI | SIMULATED | Demo generator | Label check | Provider key required | Configure provider/model |
 | 29 | Live weather | SIMULATED | Demo generator | Label check | Provider key required | Configure provider/model |

@@ -1,1 +1,1 @@
-{"name":"EarthSense AI","short_name":"EarthSense","start_url":"/","display":"standalone","background_color":"#100c26","theme_color":"#171233","description":"Sense the Earth. Secure the Future."}
+{"name":"EarthSense AI","short_name":"EarthSense","start_url":"/","scope":"/","display":"standalone","background_color":"#000000","theme_color":"#000000","description":"Sense the Earth. Secure the Future.","icons":[{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}

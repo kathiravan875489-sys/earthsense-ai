@@ -1,23 +1,53 @@
-# EarthSense AI v8 — Review 1 Focused
+# EarthSense AI v30 — Error-Free Hardened (Citizen / Authority)
+Created by Team TITANS • Sense the Earth. Secure the Future.
+Run: extract to C:\earthsense-v30 (outside OneDrive) → double-click EARTHSENSE-START-HERE.bat → http://localhost:3760
+VS Code: open folder → terminal `npm start` → http://localhost:3760
+Pure black background. 7 pages: Dashboard, Report Issue (Citizen only), Pollution Scanner, Reports Board, Live Risk Map, Authority Desk, Prevention (both roles).
+New: Earth Pulse 7-day trend, Predictive Hotspot Forecast (explained estimate), Cleanup Mission Planner, Department Performance Scoreboard, Report Quality Score + duplicate check, map colour legend, board sort/count, emergency escalation, smart auto-assign, impact report print, copy live summary, large-text accessibility.
+Negatives fixed: deterministic unique report IDs (no random collision), lat/lng validation, photo type/8MB validation, double-submit guard, alerts toggle truly suppresses notifications, theme/GPS toggle sync, storage-full handling + old-data migration, deterministic officer rotation.
+Honest: sample data, local rules classifier labelled "Local rules — no AI", forecast is explained estimate not measured prediction, live multi-user/trained vision/government delivery need accounts/keys/hosting.
 
-INNOVATHON 2026 • Problem Statement 25 • Social Impact & Sustainability
-**Sense the Earth. Secure the Future.** Created by Team TITANS.
+Scroll fix v13: content scrolls in one area only, sidebar scroll is contained (no chaining into the page), page switch returns to top, map wheel-zoom only after clicking the map, ↑ Top button on long pages.
 
-## Run (laptop)
-Extract to `C:\earthsense-v8` (outside OneDrive) → double-click `EARTHSENSE-START-HERE.bat` → http://localhost:3760
-Node.js only, no npm install. Map tiles need internet; schematic fallback works offline.
+Topbar v14: EARTHSENSE AI brand, Guest session, clock, Glow, Light/Dark and + Report bar appears on Dashboard only; other pages open clean without it (Quick Controls remain in sidebar).
 
-## Review 1 focus (8 pages)
-Dashboard (urgent queue, hotspots, SLA board, points) → Report Issue (photo + GPS) →
-Pollution Scanner (on-device analysis + before/after proof) → Reports Board →
-Live Risk Map (GPS dot, pins, hotspot heat) → Biodiversity → Authority Desk → Judge Demo (PS 25 coverage).
+Prototype flow v15: Dashboard shows the complete 7-step flow — login, upload image, AI analysis, GPS location, complaint creation, admin verification, and status tracking. Every step is tappable and opens the matching prototype page.
 
-Removed for focus: Account, Live Monitor, My Complaints (merged into Reports Board),
-Community, Impact (export moved to Reports Board), AI Assistant page (guide chat remains),
-Admin & Audit, App Guidance (merged into Judge Demo), Green Route, Plantation Tracker,
-privacy redaction card, full-stack source folder. No tool names shown in the UI.
+Demo accounts v16 (demo-only, local): Citizen citizen@demo / demo123; Authority authority@demo / demo123. Flow: Citizen login → upload garbage Before photo + GPS → submit complaint → switch Authority login → Authority Desk → upload cleaned After photo → Resolve & Upload After Photo → Reports Board shows Before/After proof. Photos are stored as compressed thumbnails in this browser localStorage; sample reports may not have stored photos.
 
-## Honest limits
-Offline sample data in one browser; classifier labelled "Local rules — no AI";
-live multi-user, trained vision model, government submission need accounts/keys/hosting.
-Feature matrix: docs/FEATURE-MATRIX.md • Demo script: docs/REVIEW1-DEMO.md
+Top-right Login v17: a permanent 🔐 Login button sits at the top-right on every page (first screen included). Click it to choose Citizen Login (citizen@demo / demo123) or Authority Login (authority@demo / demo123) — two separate demo cards with username + password fields. After login the button shows the active demo account; click it again to switch account or logout. Citizen uploads a garbage Before photo and submits; Authority logs in, sees that complaint in Authority Desk, uploads the cleaned After photo and resolves it. Demo accounts are local/demo-only in this browser.
+
+
+v19 Authority Dashboard: Logout button top-right + bottom-right for both Citizen and Authority (returns to login gate). Scanner After-photo card removed (Authority Desk keeps After-photo resolve). Export CSV/JSON removed. All dropdowns black with white text. Authority nav: Authority Desk first, Live Risk Map second, no Report Issue, board renamed Authority Reports Board. Authority Dashboard shows total/category/Critical-Medium-Low numbers + round donut chart (red/orange/green) live-computed. Biodiversity removed.
+
+v18: Login screen is the first screen — dashboard and features open only after Citizen (citizen@demo / demo123) or Authority (authority@demo / demo123) login. Dashboard demo-accounts / how-it-works cards removed. A citizen garbage-photo complaint appears in the Authority Desk (photo reports first) for After-photo resolution. Demo accounts are local/demo-only.
+
+
+v20 Royal Intro: Opening royal 3D cinematic intro (rotating earth orb, orbit rings, particles, Skip Intro, auto-continue ~4.5s to login gate; reduced-motion shortens it). Built with ANBU-catalogue style techniques recreated zero-dependency locally (Three.js-style 3D orb/rings, GSAP-style motion, tsParticles-style particles) — no tool labels in UI. Authority login: no Authority Reports Board (resolve proof shows inside Authority Desk). Citizen login: no Authority Desk in nav or dashboard. Floating bottom-right Logout removed (top-right + sidebar Logout kept). EarthSense Guide is now a round floating button. Quick Controls redesigned neat aligned rows with premium 3D toggles.
+
+v21 3D Background: Royal intro design language across the whole app — persistent 3D animated background behind login and every page (rotating wireframe earth orb, orbit rings with orbiting dots, floating particles, aurora glow, subtle grid, mouse parallax; pure black base, emerald/cyan/violet). Pointer-events none so clicks/scroll are unaffected; pauses when tab hidden; reduced-motion respected; Glow toggle dims it. Page/card entrance stagger, hero shimmer, glass cards, button shine, nav glow, donut chart animate-in, authority stat count-up. All v20 role behaviour preserved.
+
+
+v22 Clear Text: Top/dashboard Logout removed — one clear red Logout button in the sidebar for both Citizen and Authority (returns to login gate). Text visibility fixed across the whole app: near-white primary text, light secondary text, stronger dark card/sidebar/topbar backgrounds with blur, larger/bolder labels, nav, Quick Controls, form placeholders, badges, donut legend and Guide chat — readable in both light and dark theme settings over the dimmed 3D background.
+
+
+v23 Prevention Intelligence: Root Cause Analysis (area+category pattern, likely causes with evidence, confidence estimate, permanent solution), What-If Simulator (dustbins/collection/CCTV-signboard/awareness/faster SLA sliders, explained deterministic formula, labelled simulation estimate — local rules, not measured), Recurrence Detection (same area+category repeats incl. resolved-then-again, risk badge; new matching citizen report flags Recurrence detected), prevention flowchart stepper. Uses existing report data only — no sensors, government API or satellite needed initially.
+
+v24 additions: Prevention Score (per-area 0-100 + overall city score, explained formula, colour bands, live computed; estimate — local rules), Area Leaderboard (ranked by Prevention Score, best area crown), Citizen Certificate (name input, points/level/reports/confirmations, royal preview, PNG download + print, offline), Voice Report (Tamil/English Web Speech recognition where browser supports, honest fallback, fills description), Emergency Quick Report (citizen floating button, opens Report with Critical priority preset risk 90+).
+
+v25 full improve: dashboard Prevention Score mini card + recent activity + quick actions, live report quality checklist + duplicate warning + GPS status, bigger photo previews, scanner next-action card, board status timelines, map hotspot list click-to-Root-Cause, authority priority queue bar + bulk assign + overdue highlight, authority dashboard department performance + prevention summary, flowchart step highlight, guide answers for voice/emergency/root cause/simulator/recurrence/certificate/prevention score, UI focus/hover/mobile polish. All v24 features preserved.
+
+v26 professional certificate: ornate royal black/emerald/gold certificate design (border, globe logo, Earth Guardian seal with ribbons, stats boxes, signature + date/certificate ID) in preview, 2480x1754 PNG download and A4 landscape print. All v25 features preserved.
+
+
+v27 minus-fix: Download/Restore Backup (all data JSON) + auto-save indicator + storage-full trim/retry; optional real AI Guide via free Gemini/Groq/OpenRouter key in .env.local (copy .env.example; never paste key in chat) with honest "Local rules — no AI" fallback + /api/ai/status; Supabase/PostGIS migration SQL (supabase/migrations/001_earthsense.sql) + docs/SUPABASE-SETUP.md (Not configured until his account); vercel.json + docs/DEPLOYMENT-CHECKLIST.md; browser notifications for Critical/recurrence/overdue + docs/NOTIFICATIONS-PROVIDERS.md (SMS/email need provider); offline banner + offline report queue auto-sync + service worker v27 app-shell cache; map popup XSS escaping + input sanitising; certificate unique ID + verify code + verify UI; skip link/Alt+1-6 keyboard/aria labels; CSP/security headers/rate limits; manifest icon. Full list: docs/MINUS-FIX-REPORT.md. Remaining only-his-accounts: AI key, Supabase project, SMS/email provider, public deploy, trained vision/government/satellite.
+
+
+v28 EarthSense AI Assistant: royal round AI button opens full assistant — answers anything about the app in English/Tamil/Tanglish with typo+synonym matching, live-data answers (total/critical/worst area/city score/points/overdue/recurrence), action buttons, suggested + follow-up chips, typing animation, local chat history + clear, voice input (Tamil/English) + voice reply toggle, copy answer, context memory ("innum sollu"), guided demo mode in chat, report drafting with prefill, area intelligence, category prevention advice, daily briefing, simple mode + short/detailed toggles. Honest label "Local knowledge — no AI" without a key; with free Gemini/Groq/OpenRouter key in .env.local it uses real AI with app knowledge + live context, local fallback if provider fails. Unknown questions get honest fallback + nearest chips, never invented.
+
+v29: top logout/login button removed on all pages; fixed bottom-right Logout button (both roles, stacked below AI assistant, sidebar logout kept); intro shows first then login automatically, Skip Intro button removed.
+Full English visible UI: all labels/buttons/placeholders/toasts/chips English only; AI assistant answers in English by default and replies in Tamil/Tanglish only when the user asks in that language.
+
+
+v30 error-free hardening: START file checks Node.js is installed (clear English message + https://nodejs.org download hint if missing), works from any folder including paths with spaces/OneDrive, keeps the window open with a clear message on any error. If port 3760 is busy (old EarthSense still open) the server automatically uses the next free port, prints the correct address and opens that address in the browser. Server never crashes on bad requests: bad JSON, oversized payload (413), unknown routes, missing files and malformed URLs all get friendly answers; /health endpoint reports v30. App: global error handler shows a friendly English message and keeps your data safe; corrupt or old saved data is auto-repaired and migrated; photo/GPS/voice/camera/notification permission-denied cases are handled with clear messages; offline queue, map-tile fallback and AI local fallback verified; double-submit guard kept. Tested: automated tests, fresh-extract clean-room run, full browser flow (intro -> Citizen login -> report -> Authority resolve -> Prevention -> AI chat -> bottom-right logout) with 0 console errors. No software can be guaranteed error-free on every laptop — if anything still errors, screenshot it and it will be fixed.
+Run: extract to C:\earthsense-v30 (outside OneDrive is best) -> double-click EARTHSENSE-START-HERE.bat -> browser opens http://localhost:3760 (or next free port, shown in the window).
