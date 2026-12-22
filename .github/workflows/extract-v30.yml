@@ -1,0 +1,32 @@
+name: Extract EarthSense AI v30
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace old files with v30 source
+        run: |
+          set -e
+          rm -rf /tmp/extract && mkdir -p /tmp/extract
+          unzip -q earthsense-v30-error-free.zip -d /tmp/extract
+          SRC=/tmp/extract
+          count=$(find /tmp/extract -mindepth 1 -maxdepth 1 | wc -l)
+          if [ "$count" -eq 1 ]; then
+            only=$(find /tmp/extract -mindepth 1 -maxdepth 1)
+            if [ -d "$only" ]; then SRC="$only"; fi
+          fi
+          echo "Source dir: $SRC"
+          find "$SRC" -maxdepth 2 | head -n 100
+          test -n "$(find "$SRC" -maxdepth 3 -name index.html | head -n 1)"
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name earthsense-v30-error-free.zip -exec rm -rf {} +
+          cp -a "$SRC"/. .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Extract EarthSense AI v30 source" || echo "No changes"
+          git push
